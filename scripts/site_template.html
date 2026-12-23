@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Cpath d=%22M16 6a3 3 0 1 1 3 3l-3 2L3 24h26L16 11%22 fill=%22none%22 stroke=%22%23b3261e%22 stroke-width=%222.4%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22/%3E%3C/svg%3E">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Next Week's Edit · a two-stage fashion recommender on H&amp;M</title>
@@ -30,6 +31,7 @@ header.top .wrap{display:flex;align-items:center;gap:22px;height:58px}
 .brand i{color:var(--red)}
 nav.sec{display:flex;gap:18px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;overflow-x:auto;scrollbar-width:none;flex:1}
 nav.sec::-webkit-scrollbar{display:none}
+@media (max-width:1100px){nav.sec{-webkit-mask-image:linear-gradient(90deg,#000 82%,transparent);mask-image:linear-gradient(90deg,#000 82%,transparent);padding-right:24px}}
 nav.sec a{text-decoration:none;color:var(--ink2);white-space:nowrap;padding:4px 0;border-bottom:1px solid transparent}
 nav.sec a:hover{border-color:var(--ink)}
 .code-link{font-family:var(--mono);font-size:12px;text-decoration:none;border:1px solid var(--ink);padding:5px 10px;white-space:nowrap}
@@ -50,7 +52,7 @@ section.block{padding:84px 0 40px;border-top:1px solid var(--line)}
 .note{font-size:14px;color:var(--muted);line-height:1.5}
 .mono{font-family:var(--mono)}
 /* ---------- hero ---------- */
-.hero{padding:56px 0 20px}
+.hero{padding-top:56px;padding-bottom:20px}
 .rail-stage{position:relative;margin:30px -8px 0;padding:0 8px;overflow-x:auto;overflow-y:visible;scrollbar-width:thin}
 .rail{position:relative;min-width:900px;height:184px}
 .rail .bar{position:absolute;left:0;right:0;top:16px;height:9px;border-radius:5px;
@@ -109,7 +111,7 @@ select{font-family:var(--mono);font-size:14px;padding:6px 8px;border:1px solid v
 .room .rail{height:170px;min-width:740px}
 .room .hanger,.room .hanger svg{width:58px}
 .swipe{display:none;font-size:12px;color:var(--muted);text-align:right;margin-top:-4px}
-@media (max-width:760px){.swipe{display:block}}
+@media (max-width:920px){.swipe{display:block}}
 #timeline{overflow-x:auto}
 #timeline svg{min-width:760px}
 .verdict{display:flex;gap:18px;flex-wrap:wrap;align-items:baseline;margin:6px 0 2px;font-size:15px}
@@ -217,8 +219,15 @@ footer{border-top:1px solid var(--line);margin-top:50px;padding:26px 0 40px;font
 .tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--paper);font-size:13px;padding:6px 9px;border-radius:3px;max-width:260px;z-index:50;opacity:0;transition:opacity .12s;line-height:1.35}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 /* ---------- responsive ---------- */
-@media (max-width:980px){
+@media (max-width:1180px){
   .fit{grid-template-columns:1fr}
+  .cpanel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:26px;align-items:start}
+  .cpanel>*{grid-column:2}
+  .cpanel>.chips{grid-column:1;grid-row:1}.cpanel>.picker{grid-column:1;grid-row:2}.cpanel>#luckyC{grid-column:1;grid-row:3;align-self:start}
+  .cpanel>#whoName{grid-row:1}.cpanel>#whoSub{grid-row:2}.cpanel>.shelf-h{grid-row:3}.cpanel>#shelf{grid-row:4}
+}
+@media (max-width:720px){.cpanel{display:block}}
+@media (max-width:980px){
   .two{grid-template-columns:1fr}
   .detail{grid-template-columns:1fr}
   .pattern{grid-template-columns:repeat(4,1fr)}
@@ -270,7 +279,7 @@ footer{border-top:1px solid var(--line);margin-top:50px;padding:26px 0 40px;font
   <div class="sechead"><span class="secno">i</span><div><h2>The fitting room</h2><div class="secsub">240 real customers · 8 models · one validation week</div></div></div>
   <p class="lede">Pick a customer, see their last purchases, then dress the rail with any model. A red tag means they <b>really bought</b> that article in the week of <span id="weekTxt"></span>. Click a hanger for its hang tag; the two-stage ranker also says why it picked each item.</p>
   <div class="fit">
-    <div class="panel">
+    <div class="panel cpanel">
       <div class="chips" id="segChips" role="group" aria-label="Customer segment"></div>
       <div class="picker">
         <button class="btn" id="prevC" aria-label="Previous customer">‹</button>
