@@ -1,0 +1,13 @@
+# the notebook (Kaggle image already has most of these)
+numpy
+pandas
+scipy
+pyarrow
+lightgbm>=4
+implicit
+torch
+scikit-learn
+matplotlib
+kagglehub
+# checks and demo build
+pytest

@@ -1,0 +1,1363 @@
+[
+ {
+  "type": "hit",
+  "segment": "heavy (26+)",
+  "recently_bought": [
+   "SPORT Malaga tank (Vest top, Black)",
+   "SPORT Malaga tank (Vest top, Black)",
+   "SPORT Malaga tank (Vest top, Black)",
+   "LOGG Citrine dress (Dress, Dark Pink)",
+   "Velvet scrunchie (Hair string, Orange)",
+   "LOGG Citrine dress (Dress, Dark Blue)",
+   "ED Husky dress (Dress, Black)",
+   "DIV+ Brandy Party denim (Jacket, Light Grey)"
+  ],
+  "actual": [
+   {
+    "article_id": 865430006,
+    "label": "LOGG Barcelona tunic dress (Dress, Black)",
+    "status": "not retrieved by any source"
+   },
+   {
+    "article_id": 900279001,
+    "label": "HM+ Tina dress (Dress, Black)",
+    "status": "HIT at rank 8"
+   }
+  ],
+  "recommended": [
+   {
+    "rank": 1,
+    "article_id": 953763001,
+    "label": "SPORT Malaga tank (Vest top, Black)",
+    "hit": false,
+    "sources": [
+     "Buy-again"
+    ],
+    "why": "You bought this 3x before (last 1 days ago). Strongest model signals: time since you bought it, recently bought by you."
+   },
+   {
+    "rank": 2,
+    "article_id": 874465002,
+    "label": "LOGG Citrine dress (Dress, Dark Pink)",
+    "hit": false,
+    "sources": [
+     "Buy-again"
+    ],
+    "why": "You bought this 1x before (last 4 days ago). Strongest model signals: time since you bought it, recently bought by you."
+   },
+   {
+    "rank": 3,
+    "article_id": 874465001,
+    "label": "LOGG Citrine dress (Dress, Black)",
+    "hit": false,
+    "sources": [
+     "Item-to-item CF",
+     "ALS",
+     "Two-tower"
+    ],
+    "why": "Same product as one you bought, in another colour. Often bought together with “LOGG Citrine dress”, which you bought. Strongest model signals: two-tower taste match, same product in another colour."
+   },
+   {
+    "rank": 4,
+    "article_id": 906696003,
+    "label": "SPORT Mist loose tank (Vest top, Dark Grey)",
+    "hit": false,
+    "sources": [
+     "Item-to-item CF"
+    ],
+    "why": "Often bought together with “SPORT Malaga tank”, which you bought. Strongest model signals: bought together with your items, two-tower taste match."
+   },
+   {
+    "rank": 5,
+    "article_id": 905507003,
+    "label": "SPORT Karin padded bra. (Other accessories, Black)",
+    "hit": false,
+    "sources": [
+     "Item-to-item CF",
+     "ALS"
+    ],
+    "why": "Often bought together with “SPORT Malaga tank”, which you bought. Strongest model signals: bought together with your items, two-tower taste match."
+   },
+   {
+    "rank": 6,
+    "article_id": 556539014,
+    "label": "Velvet scrunchie (Hair string, Orange)",
+    "hit": false,
+    "sources": [
+     "Buy-again"
+    ],
+    "why": "You bought this 1x before (last 4 days ago). Strongest model signals: time since you bought it, recently bought by you."
+   },
+   {
+    "rank": 7,
+    "article_id": 928719001,
+    "label": "DIV+ Audrey (Dress, Black)",
+    "hit": false,
+    "sources": [
+     "ALS",
+     "Two-tower"
+    ],
+    "why": "Close to your taste profile (embedding retrieval). Strongest model signals: two-tower taste match, BPR taste match."
+   },
+   {
+    "rank": 8,
+    "article_id": 900279001,
+    "label": "HM+ Tina dress (Dress, Black)",
+    "hit": true,
+    "sources": [
+     "Two-tower"
+    ],
+    "why": "Close to your taste profile (embedding retrieval). Strongest model signals: two-tower taste match, selling fast this week."
+   },
+   {
+    "rank": 9,
+    "article_id": 832177001,
+    "label": "ED Honey PU dress (Dress, Black)",
+    "hit": false,
+    "sources": [
+     "Two-tower"
+    ],
+    "why": "Close to your taste profile (embedding retrieval). Strongest model signals: two-tower taste match, BPR taste match."
+   },
+   {
+    "rank": 10,
+    "article_id": 874465005,
+    "label": "LOGG Citrine dress (Dress, Dark Yellow)",
+    "hit": false,
+    "sources": [
+     "Item-to-item CF"
+    ],
+    "why": "Same product as one you bought, in another colour. Often bought together with “LOGG Citrine dress”, which you bought. Strongest model signals: same product in another colour, two-tower taste match."
+   },
+   {
+    "rank": 11,
+    "article_id": 572957023,
+    "label": "SPORT Havana HW tights (Leggings/Tights, Black)",
+    "hit": false,
+    "sources": [
+     "ALS"
+    ],
+    "why": "Same product as one you bought, in another colour. Strongest model signals: same product in another colour, two-tower taste match."
+   },
+   {
+    "rank": 12,
+    "article_id": 556539001,
+    "label": "Velvet scrunchie (Hair ties, Black)",
+    "hit": false,
+    "sources": [
+     "ALS"
+    ],
+    "why": "Same product as one you bought, in another colour. Strongest model signals: same product in another colour, selling fast this week."
+   }
+  ]
+ },
+ {
+  "type": "hit",
+  "segment": "heavy (26+)",
+  "recently_bought": [
+   "Harrison short sleeve top CN (Top, Black)",
+   "Harrison short sleeve top CN (Top, Black)",
+   "Hilton (Cardigan, Grey)",
+   "FRAME Easy Care TVP (Shirt, White)",
+   "Nicky long. (Vest top, Black)",
+   "TD Hugo Stretch PQ (Shirt, Light Blue)",
+   "Control Top 30 den 1p Tights (Leggings/Tights, Black)",
+   "Control Top 30 den 1p Tights (Leggings/Tights, Black)"
+  ],
+  "actual": [
+   {
+    "article_id": 762846027,
+    "label": "Lucy blouse (Shirt, Beige)",
+    "status": "HIT at rank 5"
+   },
+   {
+    "article_id": 809238001,
+    "label": "Atomic Wrap Sweater (Sweater, Black)",
+    "status": "retrieved, ranked 44"
+   },
+   {
+    "article_id": 902026002,
+    "label": "Golbat Wool Coat (Jacket, Light Beige)",
+    "status": "not retrieved by any source"
+   }
+  ],
+  "recommended": [
+   {
+    "rank": 1,
+    "article_id": 896152002,
+    "label": "Amelie (T-shirt, Black)",
+    "hit": false,
+    "sources": [
+     "ALS",
+     "Two-tower",
+     "Popular in age band"
+    ],
+    "why": "Popular with customers aged 60+ last week. Strongest model signals: selling fast this week, two-tower taste match."
+   },
+   {
+    "rank": 2,
+    "article_id": 896169002,
+    "label": "Hilton (Cardigan, Grey)",
+    "hit": false,
+    "sources": [
+     "Buy-again",
+     "ALS",
+     "Two-tower"
+    ],
+    "why": "You bought this 1x before (last 20 days ago). Strongest model signals: selling fast this week, time since you bought it."
+   },
+   {
+    "rank": 3,
+    "article_id": 903926001,
+    "label": "Columbo Dress (Top, Black)",
+    "hit": false,
+    "sources": [
+     "Popular in age band"
+    ],
+    "why": "Popular with customers aged 60+ last week. Strongest model signals: selling fast this week, trending up."
+   },
+   {
+    "rank": 4,
+    "article_id": 910601003,
+    "label": "Pixie PU (Trousers, Beige)",
+    "hit": false,
+    "sources": [
+     "Two-tower",
+     "Popular in age band"
+    ],
+    "why": "Popular with customers aged 60+ last week. Strongest model signals: selling fast this week, trending up."
+   },
+   {
+    "rank": 5,
+    "article_id": 762846027,
+    "label": "Lucy blouse (Shirt, Beige)",
+    "hit": true,
+    "sources": [
+     "Popular (last week)"
+    ],
+    "why": "Same product as one you bought, in another colour. #9 best-seller last week. Strongest model signals: trending up, selling fast this week."
+   },
+   {
+    "rank": 6,
+    "article_id": 678942001,
+    "label": "Harrison short sleeve top CN (Top, Black)",
+    "hit": false,
+    "sources": [
+     "Buy-again",
+     "ALS",
+     "Two-tower"
+    ],
+    "why": "You bought this 2x before (last 20 days ago). Strongest model signals: selling fast this week, time since you bought it."
+   },
+   {
+    "rank": 7,
+    "article_id": 924243001,
+    "label": "Ohlsson (Sweater, Beige)",
+    "hit": false,
+    "sources": [
+     "Popular (last week)",
+     "Popular in age band"
+    ],
+    "why": "#4 best-seller last week. Strongest model signals: trending up, selling fast this week."
+   },
+   {
+    "rank": 8,
+    "article_id": 751471043,
+    "label": "Pluto RW slacks (1) (Trousers, Black)",
+    "hit": false,
+    "sources": [
+     "Two-tower",
+     "Popular in age band"
+    ],
+    "why": "Popular with customers aged 60+ last week. Strongest model signals: selling fast this week, two-tower taste match."
+   },
+   {
+    "rank": 9,
+    "article_id": 896169005,
+    "label": "Hilton (Cardigan, Light Purple)",
+    "hit": false,
+    "sources": [
+     "Popular in age band"
+    ],
+    "why": "Same product as one you bought, in another colour. Popular with customers aged 60+ last week. Strongest model signals: trending up, selling fast this week."
+   },
+   {
+    "rank": 10,
+    "article_id": 918522001,
+    "label": "Jackie cable vest (Sweater, Off White)",
+    "hit": false,
+    "sources": [
+     "Popular (last week)",
+     "Popular in age band"
+    ],
+    "why": "#3 best-seller last week. Strongest model signals: selling fast this week, trending up."
+   },
+   {
+    "rank": 11,
+    "article_id": 893059004,
+    "label": "Stacey (Cardigan, Black)",
+    "hit": false,
+    "sources": [
+     "Two-tower"
+    ],
+    "why": "Close to your taste profile (embedding retrieval). Strongest model signals: selling fast this week, your shopping recency."
+   },
+   {
+    "rank": 12,
+    "article_id": 910601002,
+    "label": "Pixie PU (Trousers, Beige)",
+    "hit": false,
+    "sources": [
+     "Two-tower",
+     "Popular in age band"
+    ],
+    "why": "Popular with customers aged 60+ last week. Strongest model signals: selling fast this week, your shopping recency."
+   }
+  ]
+ },
+ {
+  "type": "ranking miss",
+  "segment": "heavy (26+)",
+  "recently_bought": [
+   "Julia RW Skinny Denim TRS (Trousers, Dark Grey)",
+   "FIG TANK (Vest top, Black)",
+   "Ozzy  HW Denim Shorts (Shorts, Black)",
+   "Maja HW  WovenTRS (Trousers, Black)",
+   "Olga Tank TVP (Vest top, Light Yellow)",
+   "RONNY R-NECK (T-shirt, Dark Green)",
+   "Jade Trash HW Skinny Denim TRS (Trousers, Light Blue)",
+   "Maja HW  WovenTRS (Trousers, Black)"
+  ],
+  "actual": [
+   {
+    "article_id": 516903024,
+    "label": "Sally Structure TVP (Sweater, Dark Red)",
+    "status": "not retrieved by any source"
+   },
+   {
+    "article_id": 760084003,
+    "label": "Victorville HW Pull-on TRS (Trousers, Black)",
+    "status": "retrieved, ranked 18"
+   },
+   {
+    "article_id": 762600009,
+    "label": "COZY DORRI TOP (Sweater, White)",
+    "status": "not retrieved by any source"
+   },
+   {
+    "article_id": 788575002,
+    "label": "Maja cargo Slim HW Denim (Trousers, Dark Grey)",
+    "status": "not retrieved by any source"
+   },
+   {
+    "article_id": 827968016,
+    "label": "Antonia heavy t-shirt (T-shirt, Grey)",
+    "status": "not retrieved by any source"
+   },
+   {
+    "article_id": 894687001,
+    "label": "Banksy Sneaker (Sneakers, White)",
+    "status": "not retrieved by any source"
+   },
+   {
+    "article_id": 913597001,
+    "label": "Cusco Embroided Sweater (Sweater, Black)",
+    "status": "not retrieved by any source"
+   }
+  ],
+  "recommended": [
+   {
+    "rank": 1,
+    "article_id": 719530003,
+    "label": "Maja HW  WovenTRS (Trousers, Black)",
+    "hit": false,
+    "sources": [
+     "Buy-again",
+     "ALS"
+    ],
+    "why": "You bought this 3x before (last 84 days ago). Strongest model signals: you bought it before, your shopping recency."
+   },
+   {
+    "rank": 2,
+    "article_id": 621381012,
+    "label": "Jade Trash HW Skinny Denim TRS (Trousers, Black)",
+    "hit": false,
+    "sources": [
+     "Item-to-item CF",
+     "ALS",
+     "Two-tower"
+    ],
+    "why": "Same product as one you bought, in another colour. Often bought together with “Jade Trash HW Skinny Denim TRS”, which you bought. Strongest model signals: same product in another colour, selling fast this week."
+   },
+   {
+    "rank": 3,
+    "article_id": 706016001,
+    "label": "Jade HW Skinny Denim TRS (Trousers, Black)",
+    "hit": false,
+    "sources": [
+     "Item-to-item CF",
+     "ALS",
+     "Two-tower"
+    ],
+    "why": "Often bought together with “Maja HW  WovenTRS”, which you bought. Strongest model signals: two-tower taste match, selling fast this week."
+   },
+   {
+    "rank": 4,
+    "article_id": 562245046,
+    "label": "Luna skinny RW (Trousers, Black)",
+    "hit": false,
+    "sources": [
+     "ALS"
+    ],
+    "why": "You bought this 1x before (last 308 days ago). Strongest model signals: selling fast this week, time since you bought it."
+   },
+   {
+    "rank": 5,
+    "article_id": 706016002,
+    "label": "Jade HW Skinny Denim TRS (Trousers, Light Blue)",
+    "hit": false,
+    "sources": [
+     "ALS",
+     "Two-tower",
+     "Popular in age band"
+    ],
+    "why": "Popular with customers aged <20 last week. Strongest model signals: selling fast this week, two-tower taste match."
+   },
+   {
+    "rank": 6,
+    "article_id": 448509014,
+    "label": "Perrie Slim Mom Denim TRS (Trousers, Blue)",
+    "hit": false,
+    "sources": [
+     "Two-tower",
+     "Popular (last week)",
+     "Popular in age band"
+    ],
+    "why": "#5 best-seller last week. Strongest model signals: selling fast this week, two-tower taste match."
+   },
+   {
+    "rank": 7,
+    "article_id": 706016062,
+    "label": "Jade HW Skinny Denim TRS (Trousers, Black)",
+    "hit": false,
+    "sources": [
+     "Two-tower"
+    ],
+    "why": "Close to your taste profile (embedding retrieval). Strongest model signals: selling fast this week, your shopping recency."
+   },
+   {
+    "rank": 8,
+    "article_id": 767423001,
+    "label": "Kady Mock Neck Sweater TVP (Sweater, White)",
+    "hit": false,
+    "sources": [
+     "Popular in age band"
+    ],
+    "why": "Popular with customers aged <20 last week. Strongest model signals: trending up, selling fast this week."
+   },
+   {
+    "rank": 9,
+    "article_id": 706016003,
+    "label": "Jade HW Skinny Denim TRS (Trousers, Dark Blue)",
+    "hit": false,
+    "sources": [
+     "ALS",
+     "Two-tower"
+    ],
+    "why": "Close to your taste profile (embedding retrieval). Strongest model signals: selling fast this week, two-tower taste match."
+   },
+   {
+    "rank": 10,
+    "article_id": 554450001,
+    "label": "Julia RW Skinny Denim TRS (Trousers, Black)",
+    "hit": false,
+    "sources": [
+     "ALS"
+    ],
+    "why": "Same product as one you bought, in another colour. Strongest model signals: same product in another colour, selling fast this week."
+   },
+   {
+    "rank": 11,
+    "article_id": 621381014,
+    "label": "Jade Trash HW Skinny Denim TRS (Trousers, Dark Blue)",
+    "hit": false,
+    "sources": [
+     "Buy-again",
+     "Two-tower"
+    ],
+    "why": "You bought this 1x before (last 86 days ago). Strongest model signals: two-tower taste match, your shopping recency."
+   },
+   {
+    "rank": 12,
+    "article_id": 719530014,
+    "label": "Maja HW  WovenTRS (Trousers, Beige)",
+    "hit": false,
+    "sources": [
+     "Item-to-item CF"
+    ],
+    "why": "Same product as one you bought, in another colour. Often bought together with “Maja HW  WovenTRS”, which you bought. Strongest model signals: same product in another colour, bought together with your items."
+   }
+  ]
+ },
+ {
+  "type": "ranking miss",
+  "segment": "regular (6-25)",
+  "recently_bought": [
+   "Flirt mini (Sweater, Light Beige)",
+   "Jenna (Blazer, Dark Grey)",
+   "Samantha Push Melbourne (Bra, Black)",
+   "Samantha Push Melbourne (Bra, Dark Red)",
+   "Maltese trow on cardigan (Cardigan, Light Grey)",
+   "Samantha Push Melbourne (Bra, Black)",
+   "Cat Tee. (T-shirt, Black)",
+   "Samantha Push Melbourne (Bra, Dark Red)"
+  ],
+  "actual": [
+   {
+    "article_id": 612800009,
+    "label": "Darby blouse (Blouse, Black)",
+    "status": "not retrieved by any source"
+   },
+   {
+    "article_id": 752814022,
+    "label": "Milk RW slack (Trousers, Black)",
+    "status": "retrieved, ranked 28"
+   }
+  ],
+  "recommended": [
+   {
+    "rank": 1,
+    "article_id": 873771001,
+    "label": "Jenna (Blazer, Dark Grey)",
+    "hit": false,
+    "sources": [
+     "Buy-again",
+     "ALS",
+     "BPR"
+    ],
+    "why": "You bought this 1x before (last 5 days ago). Strongest model signals: time since you bought it, how much you shopped this month."
+   },
+   {
+    "rank": 2,
+    "article_id": 874704002,
+    "label": "Flirt mini (Sweater, Light Beige)",
+    "hit": false,
+    "sources": [
+     "Buy-again",
+     "ALS",
+     "BPR"
+    ],
+    "why": "You bought this 1x before (last 5 days ago). Strongest model signals: time since you bought it, how much you shopped this month."
+   },
+   {
+    "rank": 3,
+    "article_id": 893133001,
+    "label": "Osman crew (Sweater, Off White)",
+    "hit": false,
+    "sources": [
+     "Item-to-item CF",
+     "ALS",
+     "BPR"
+    ],
+    "why": "Often bought together with “Flirt mini”, which you bought. Strongest model signals: selling fast this week, bought together with your items."
+   },
+   {
+    "rank": 4,
+    "article_id": 873771002,
+    "label": "Jenna (Blazer, Beige)",
+    "hit": false,
+    "sources": [
+     "Item-to-item CF",
+     "ALS"
+    ],
+    "why": "Same product as one you bought, in another colour. Often bought together with “Jenna”, which you bought. Strongest model signals: same product in another colour, bought together with your items."
+   },
+   {
+    "rank": 5,
+    "article_id": 863583001,
+    "label": "Morris (Sweater, Off White)",
+    "hit": false,
+    "sources": [
+     "Item-to-item CF",
+     "ALS",
+     "BPR",
+     "Popular in age band"
+    ],
+    "why": "Often bought together with “Flirt mini”, which you bought. Popular with customers aged 25-29 last week. Strongest model signals: selling fast this week, proposed by several sources."
+   },
+   {
+    "rank": 6,
+    "article_id": 911870004,
+    "label": "Bama1 (Sweater, Off White)",
+    "hit": false,
+    "sources": [
+     "Item-to-item CF",
+     "ALS",
+     "BPR"
+    ],
+    "why": "Often bought together with “Flirt mini”, which you bought. Strongest model signals: selling fast this week, trending up."
+   },
+   {
+    "rank": 7,
+    "article_id": 865799006,
+    "label": "Pink HW barrel (Trousers, Light Beige)",
+    "hit": false,
+    "sources": [
+     "Item-to-item CF",
+     "ALS",
+     "BPR",
+     "Popular (last week)",
+     "Popular in age band"
+    ],
+    "why": "Often bought together with “Flirt mini”, which you bought. #2 best-seller last week. Strongest model signals: trending up, selling fast this week."
+   },
+   {
+    "rank": 8,
+    "article_id": 893141002,
+    "label": "Sandy (Sweater, Beige)",
+    "hit": false,
+    "sources": [
+     "Item-to-item CF",
+     "ALS"
+    ],
+    "why": "Often bought together with “Flirt mini”, which you bought. Strongest model signals: selling fast this week, bought together with your items."
+   },
+   {
+    "rank": 9,
+    "article_id": 898694001,
+    "label": "Jasba jersey  shacket (Blazer, Light Beige)",
+    "hit": false,
+    "sources": [
+     "ALS"
+    ],
+    "why": "Close to your taste profile (embedding retrieval). Strongest model signals: selling fast this week, how new the item is."
+   },
+   {
+    "rank": 10,
+    "article_id": 906352001,
+    "label": "Lava (Sweater, Off White)",
+    "hit": false,
+    "sources": [
+     "Item-to-item CF"
+    ],
+    "why": "Often bought together with “Flirt mini”, which you bought. Strongest model signals: selling fast this week, trending up."
+   },
+   {
+    "rank": 11,
+    "article_id": 873279003,
+    "label": "Osman (Sweater, Light Beige)",
+    "hit": false,
+    "sources": [
+     "BPR"
+    ],
+    "why": "Close to your taste profile (embedding retrieval). Strongest model signals: selling fast this week, trending up."
+   },
+   {
+    "rank": 12,
+    "article_id": 863583002,
+    "label": "Morris (Sweater, Black)",
+    "hit": false,
+    "sources": [
+     "Item-to-item CF"
+    ],
+    "why": "Often bought together with “Flirt mini”, which you bought. Strongest model signals: selling fast this week, bought together with your items."
+   }
+  ]
+ },
+ {
+  "type": "retrieval miss",
+  "segment": "heavy (26+)",
+  "recently_bought": [
+   "Trailmix Seamless bralette (Bra, Black)",
+   "STRONG HW seamless tights (Leggings/Tights, Greenish Khaki)",
+   "Bounce seamless Cropped LS (Top, Black)",
+   "Railey Top (Vest top, Dark Orange)",
+   "Gold Coast (Dress, Dark Turquoise)",
+   "Straight HW ankle Femme (Trousers, Light Blue)",
+   "Skinny H.W Ankle Queens (Trousers, Light Blue)",
+   "Curvy Jeggings HW Ankle (Trousers, Black)"
+  ],
+  "actual": [
+   {
+    "article_id": 564358012,
+    "label": "PAUL R-NECK SLIM (Sweater, Black)",
+    "status": "not retrieved by any source"
+   },
+   {
+    "article_id": 636207006,
+    "label": "Slim 5pkt Lowprice (Trousers, Black)",
+    "status": "not retrieved by any source"
+   },
+   {
+    "article_id": 656491001,
+    "label": "SEBASTIAN REGULAR ROLLNECK (Sweater, Black)",
+    "status": "not retrieved by any source"
+   },
+   {
+    "article_id": 708740021,
+    "label": "MINERAL CREW(1) (Sweater, Dark Beige)",
+    "status": "not retrieved by any source"
+   },
+   {
+    "article_id": 779633019,
+    "label": "HENDRICKS CREWNECK (Sweater, Dark Blue)",
+    "status": "new item (never sold before)"
+   },
+   {
+    "article_id": 798972013,
+    "label": "Bruce skinny 5 pkt fancy (Trousers, Yellowish Brown)",
+    "status": "not retrieved by any source"
+   },
+   {
+    "article_id": 851400007,
+    "label": "Florida skirt (Skirt, Dark Beige)",
+    "status": "not retrieved by any source"
+   },
+   {
+    "article_id": 895993001,
+    "label": "Dag Tank (Vest top, Black)",
+    "status": "not retrieved by any source"
+   }
+  ],
+  "recommended": [
+   {
+    "rank": 1,
+    "article_id": 918292001,
+    "label": "STRONG HW seamless tights (Leggings/Tights, Black)",
+    "hit": false,
+    "sources": [
+     "Item-to-item CF",
+     "ALS",
+     "BPR",
+     "Two-tower",
+     "Popular (last week)",
+     "Popular in age band"
+    ],
+    "why": "Same product as one you bought, in another colour. Often bought together with “Bounce seamless Cropped LS”, which you bought. #8 best-seller last week. Strongest model signals: same product in another colour, selling fast this week."
+   },
+   {
+    "rank": 2,
+    "article_id": 918292004,
+    "label": "STRONG HW seamless tights (Leggings/Tights, Greenish Khaki)",
+    "hit": false,
+    "sources": [
+     "Buy-again",
+     "ALS",
+     "BPR",
+     "Two-tower"
+    ],
+    "why": "You bought this 1x before (last 27 days ago). Strongest model signals: selling fast this week, two-tower taste match."
+   },
+   {
+    "rank": 3,
+    "article_id": 868823007,
+    "label": "Strong seamless v-neck bralett (Top, Greenish Khaki)",
+    "hit": false,
+    "sources": [
+     "Item-to-item CF",
+     "ALS",
+     "BPR",
+     "Two-tower"
+    ],
+    "why": "Often bought together with “STRONG HW seamless tights”, which you bought. Strongest model signals: bought together with your items, proposed by several sources."
+   },
+   {
+    "rank": 4,
+    "article_id": 399223001,
+    "label": "Curvy Jeggings HW Ankle (Trousers, Black)",
+    "hit": false,
+    "sources": [
+     "Buy-again"
+    ],
+    "why": "You bought this 2x before (last 121 days ago). Strongest model signals: you bought it before, your shopping recency."
+   },
+   {
+    "rank": 5,
+    "article_id": 856270003,
+    "label": "Bounce seamless Cropped LS (Top, Black)",
+    "hit": false,
+    "sources": [
+     "Item-to-item CF",
+     "ALS"
+    ],
+    "why": "Same product as one you bought, in another colour. Often bought together with “Bounce seamless Cropped LS”, which you bought. Strongest model signals: same product in another colour, bought together with your items."
+   },
+   {
+    "rank": 6,
+    "article_id": 866731001,
+    "label": "LANA seamless HW tigths (Leggings/Tights, Black)",
+    "hit": false,
+    "sources": [
+     "ALS",
+     "BPR",
+     "Two-tower"
+    ],
+    "why": "Close to your taste profile (embedding retrieval). Strongest model signals: selling fast this week, two-tower taste match."
+   },
+   {
+    "rank": 7,
+    "article_id": 869331006,
+    "label": "Trailmix seamless bralette (C) (Bra, Black)",
+    "hit": false,
+    "sources": [
+     "BPR"
+    ],
+    "why": "Close to your taste profile (embedding retrieval). Strongest model signals: selling fast this week, trending up."
+   },
+   {
+    "rank": 8,
+    "article_id": 894956001,
+    "label": "Paros Cropped Inbuild Bra Tank (Vest top, Black)",
+    "hit": false,
+    "sources": [
+     "Item-to-item CF",
+     "ALS",
+     "BPR",
+     "Two-tower"
+    ],
+    "why": "Often bought together with “Trailmix Seamless bralette”, which you bought. Strongest model signals: selling fast this week, proposed by several sources."
+   },
+   {
+    "rank": 9,
+    "article_id": 868823008,
+    "label": "Strong seamless v-neck bralett (Top, Black)",
+    "hit": false,
+    "sources": [
+     "Item-to-item CF",
+     "ALS",
+     "Two-tower"
+    ],
+    "why": "Often bought together with “Bounce seamless Cropped LS”, which you bought. Strongest model signals: selling fast this week, proposed by several sources."
+   },
+   {
+    "rank": 10,
+    "article_id": 918292011,
+    "label": "STRONG HW seamless tights (Leggings/Tights, White)",
+    "hit": false,
+    "sources": [
+     "Item-to-item CF",
+     "ALS",
+     "BPR"
+    ],
+    "why": "Same product as one you bought, in another colour. Often bought together with “STRONG HW seamless tights”, which you bought. Strongest model signals: same product in another colour, selling fast this week."
+   },
+   {
+    "rank": 11,
+    "article_id": 861803009,
+    "label": "Sunspot Seamless Crop Top (Vest top, Black)",
+    "hit": false,
+    "sources": [
+     "ALS",
+     "Two-tower"
+    ],
+    "why": "Close to your taste profile (embedding retrieval). Strongest model signals: trending up, selling fast this week."
+   },
+   {
+    "rank": 12,
+    "article_id": 856270002,
+    "label": "Bounce seamless Cropped LS (Top, Black)",
+    "hit": false,
+    "sources": [
+     "Buy-again",
+     "Item-to-item CF",
+     "ALS",
+     "BPR"
+    ],
+    "why": "You bought this 1x before (last 27 days ago). Often bought together with “STRONG HW seamless tights”, which you bought. Strongest model signals: selling fast this week, proposed by several sources."
+   }
+  ]
+ },
+ {
+  "type": "retrieval miss",
+  "segment": "regular (6-25)",
+  "recently_bought": [
+   "Charlotte Unpadded Wire (Bra, Black)",
+   "Straight HW ankle Femme (Trousers, Light Blue)",
+   "Straight HW ankle Femme (Trousers, Light Blue)",
+   "Spice Girl 3p Micro Brazilian (Underwear bottom, Light Pink)",
+   "Stockholm linen tunic (Dress, Light Turquoise)",
+   "AMY TSHIRT (T-shirt, Light Green)",
+   "Sunday top (Vest top, Yellowish Brown)",
+   "Katja Dress (Dress, Black)"
+  ],
+  "actual": [
+   {
+    "article_id": 674606075,
+    "label": "CHARLIE SKIRT S.2 (Skirt, Light Pink)",
+    "status": "not retrieved by any source"
+   },
+   {
+    "article_id": 794760006,
+    "label": "Clingy Dress (Dress, Beige)",
+    "status": "not retrieved by any source"
+   },
+   {
+    "article_id": 800691007,
+    "label": "Claudine rib t-shirt (T-shirt, White)",
+    "status": "not retrieved by any source"
+   },
+   {
+    "article_id": 843213001,
+    "label": "Laila Ballerina (Ballerinas, Black)",
+    "status": "not retrieved by any source"
+   },
+   {
+    "article_id": 873468001,
+    "label": "Shorts HW Marley (Shorts, Blue)",
+    "status": "not retrieved by any source"
+   },
+   {
+    "article_id": 898983001,
+    "label": "Panda Ballerina (Ballerinas, Black)",
+    "status": "not retrieved by any source"
+   },
+   {
+    "article_id": 914966002,
+    "label": "Maine Linen (Blouse, White)",
+    "status": "not retrieved by any source"
+   }
+  ],
+  "recommended": [
+   {
+    "rank": 1,
+    "article_id": 865799006,
+    "label": "Pink HW barrel (Trousers, Light Beige)",
+    "hit": false,
+    "sources": [
+     "Two-tower",
+     "Popular (last week)",
+     "Popular in age band"
+    ],
+    "why": "#2 best-seller last week. Strongest model signals: trending up, selling fast this week."
+   },
+   {
+    "rank": 2,
+    "article_id": 918522001,
+    "label": "Jackie cable vest (Sweater, Off White)",
+    "hit": false,
+    "sources": [
+     "Two-tower",
+     "Popular (last week)",
+     "Popular in age band"
+    ],
+    "why": "#3 best-seller last week. Strongest model signals: selling fast this week, trending up."
+   },
+   {
+    "rank": 3,
+    "article_id": 448509014,
+    "label": "Perrie Slim Mom Denim TRS (Trousers, Blue)",
+    "hit": false,
+    "sources": [
+     "ALS",
+     "Two-tower",
+     "Popular (last week)",
+     "Popular in age band"
+    ],
+    "why": "#5 best-seller last week. Strongest model signals: selling fast this week, proposed by several sources."
+   },
+   {
+    "rank": 4,
+    "article_id": 863583001,
+    "label": "Morris (Sweater, Off White)",
+    "hit": false,
+    "sources": [
+     "Two-tower",
+     "Popular in age band"
+    ],
+    "why": "Popular with customers aged 25-29 last week. Strongest model signals: selling fast this week, your shopping recency."
+   },
+   {
+    "rank": 5,
+    "article_id": 910601002,
+    "label": "Pixie PU (Trousers, Beige)",
+    "hit": false,
+    "sources": [
+     "Two-tower"
+    ],
+    "why": "Close to your taste profile (embedding retrieval). Strongest model signals: selling fast this week, your shopping recency."
+   },
+   {
+    "rank": 6,
+    "article_id": 714790020,
+    "label": "Mom Fit Ultra HW (Trousers, Blue)",
+    "hit": false,
+    "sources": [
+     "ALS",
+     "Two-tower"
+    ],
+    "why": "Close to your taste profile (embedding retrieval). Strongest model signals: selling fast this week, your shopping recency."
+   },
+   {
+    "rank": 7,
+    "article_id": 806131001,
+    "label": "Straight HW ankle Femme (Trousers, Black)",
+    "hit": false,
+    "sources": [
+     "Item-to-item CF",
+     "ALS"
+    ],
+    "why": "Same product as one you bought, in another colour. Often bought together with “Straight HW ankle Femme”, which you bought. Strongest model signals: same product in another colour, bought together with your items."
+   },
+   {
+    "rank": 8,
+    "article_id": 751471001,
+    "label": "Pluto RW slacks (1) (Trousers, Black)",
+    "hit": false,
+    "sources": [
+     "Two-tower",
+     "Popular (last week)"
+    ],
+    "why": "#6 best-seller last week. Strongest model signals: selling fast this week, your shopping recency."
+   },
+   {
+    "rank": 9,
+    "article_id": 700765009,
+    "label": "Charlotte Unpadded Wire (Bra, White)",
+    "hit": false,
+    "sources": [
+     "Item-to-item CF",
+     "ALS",
+     "BPR"
+    ],
+    "why": "Same product as one you bought, in another colour. Often bought together with “Charlotte Unpadded Wire”, which you bought. Strongest model signals: same product in another colour, bought together with your items."
+   },
+   {
+    "rank": 10,
+    "article_id": 924243001,
+    "label": "Ohlsson (Sweater, Beige)",
+    "hit": false,
+    "sources": [
+     "Popular (last week)",
+     "Popular in age band"
+    ],
+    "why": "#4 best-seller last week. Strongest model signals: trending up, selling fast this week."
+   },
+   {
+    "rank": 11,
+    "article_id": 850917001,
+    "label": "Sadie Shirt (Shirt, White)",
+    "hit": false,
+    "sources": [
+     "Two-tower"
+    ],
+    "why": "Close to your taste profile (embedding retrieval). Strongest model signals: selling fast this week, your shopping recency."
+   },
+   {
+    "rank": 12,
+    "article_id": 910601001,
+    "label": "Pixie PU (Trousers, Black)",
+    "hit": false,
+    "sources": [
+     "Two-tower"
+    ],
+    "why": "Close to your taste profile (embedding retrieval). Strongest model signals: selling fast this week, your shopping recency."
+   }
+  ]
+ },
+ {
+  "type": "cold-start",
+  "segment": "cold (0)",
+  "recently_bought": [],
+  "actual": [
+   {
+    "article_id": 863583001,
+    "label": "Morris (Sweater, Off White)",
+    "status": "HIT at rank 6"
+   },
+   {
+    "article_id": 902388001,
+    "label": "Iris LS TPP (Top, Orange)",
+    "status": "not retrieved by any source"
+   },
+   {
+    "article_id": 906352001,
+    "label": "Lava (Sweater, Off White)",
+    "status": "not retrieved by any source"
+   }
+  ],
+  "recommended": [
+   {
+    "rank": 1,
+    "article_id": 918292001,
+    "label": "STRONG HW seamless tights (Leggings/Tights, Black)",
+    "hit": false,
+    "sources": [
+     "Two-tower",
+     "Popular (last week)",
+     "Popular in age band"
+    ],
+    "why": "#8 best-seller last week. Strongest model signals: selling fast this week, your shopping recency."
+   },
+   {
+    "rank": 2,
+    "article_id": 865799006,
+    "label": "Pink HW barrel (Trousers, Light Beige)",
+    "hit": false,
+    "sources": [
+     "Popular (last week)",
+     "Popular in age band"
+    ],
+    "why": "#2 best-seller last week. Strongest model signals: selling fast this week, your shopping recency."
+   },
+   {
+    "rank": 3,
+    "article_id": 158340001,
+    "label": "Highwaist 30 den 1p Tights (Leggings/Tights, Black)",
+    "hit": false,
+    "sources": [
+     "Popular in age band"
+    ],
+    "why": "Popular with customers aged 25-29 last week. Strongest model signals: selling fast this week, your shopping recency."
+   },
+   {
+    "rank": 4,
+    "article_id": 758034001,
+    "label": "Ivory ch brazilian 5pk (Underwear bottom, Black)",
+    "hit": false,
+    "sources": [
+     "Two-tower"
+    ],
+    "why": "Close to your taste profile (embedding retrieval). Strongest model signals: selling fast this week, your shopping recency."
+   },
+   {
+    "rank": 5,
+    "article_id": 706016001,
+    "label": "Jade HW Skinny Denim TRS (Trousers, Black)",
+    "hit": false,
+    "sources": [
+     "Two-tower"
+    ],
+    "why": "Close to your taste profile (embedding retrieval). Strongest model signals: selling fast this week, your shopping recency."
+   },
+   {
+    "rank": 6,
+    "article_id": 863583001,
+    "label": "Morris (Sweater, Off White)",
+    "hit": true,
+    "sources": [
+     "Popular in age band"
+    ],
+    "why": "Popular with customers aged 25-29 last week. Strongest model signals: selling fast this week, your shopping recency."
+   },
+   {
+    "rank": 7,
+    "article_id": 852584001,
+    "label": "SUPREME RW tights (Unknown, Black)",
+    "hit": false,
+    "sources": [
+     "Two-tower"
+    ],
+    "why": "Close to your taste profile (embedding retrieval). Strongest model signals: selling fast this week, your shopping recency."
+   },
+   {
+    "rank": 8,
+    "article_id": 673677002,
+    "label": "Henry polo. (1) (Sweater, Black)",
+    "hit": false,
+    "sources": [
+     "Popular (last week)"
+    ],
+    "why": "#11 best-seller last week. Strongest model signals: selling fast this week, your shopping recency."
+   },
+   {
+    "rank": 9,
+    "article_id": 924243001,
+    "label": "Ohlsson (Sweater, Beige)",
+    "hit": false,
+    "sources": [
+     "Popular (last week)",
+     "Popular in age band"
+    ],
+    "why": "#4 best-seller last week. Strongest model signals: selling fast this week, your shopping recency."
+   },
+   {
+    "rank": 10,
+    "article_id": 918292004,
+    "label": "STRONG HW seamless tights (Leggings/Tights, Greenish Khaki)",
+    "hit": false,
+    "sources": [
+     "Two-tower"
+    ],
+    "why": "Close to your taste profile (embedding retrieval). Strongest model signals: selling fast this week, your shopping recency."
+   },
+   {
+    "rank": 11,
+    "article_id": 372860002,
+    "label": "7p Basic Shaftless (Socks, White)",
+    "hit": false,
+    "sources": [
+     "Two-tower"
+    ],
+    "why": "Close to your taste profile (embedding retrieval). Strongest model signals: selling fast this week, your shopping recency."
+   },
+   {
+    "rank": 12,
+    "article_id": 751471001,
+    "label": "Pluto RW slacks (1) (Trousers, Black)",
+    "hit": false,
+    "sources": [
+     "Two-tower",
+     "Popular (last week)"
+    ],
+    "why": "#6 best-seller last week. Strongest model signals: selling fast this week, your shopping recency."
+   }
+  ]
+ },
+ {
+  "type": "cold-start",
+  "segment": "cold (0)",
+  "recently_bought": [],
+  "actual": [
+   {
+    "article_id": 767423001,
+    "label": "Kady Mock Neck Sweater TVP (Sweater, White)",
+    "status": "not retrieved by any source"
+   },
+   {
+    "article_id": 870328003,
+    "label": "Rooney Dress (Dress, Dark Red)",
+    "status": "not retrieved by any source"
+   },
+   {
+    "article_id": 896169005,
+    "label": "Hilton (Cardigan, Light Purple)",
+    "status": "not retrieved by any source"
+   },
+   {
+    "article_id": 933838001,
+    "label": "Megan Hoodie Price Item (Sweater, Light Green)",
+    "status": "not retrieved by any source"
+   }
+  ],
+  "recommended": [
+   {
+    "rank": 1,
+    "article_id": 918292001,
+    "label": "STRONG HW seamless tights (Leggings/Tights, Black)",
+    "hit": false,
+    "sources": [
+     "Two-tower",
+     "Popular (last week)",
+     "Popular in age band"
+    ],
+    "why": "#8 best-seller last week. Strongest model signals: selling fast this week, your shopping recency."
+   },
+   {
+    "rank": 2,
+    "article_id": 865799006,
+    "label": "Pink HW barrel (Trousers, Light Beige)",
+    "hit": false,
+    "sources": [
+     "Popular (last week)",
+     "Popular in age band"
+    ],
+    "why": "#2 best-seller last week. Strongest model signals: selling fast this week, your shopping recency."
+   },
+   {
+    "rank": 3,
+    "article_id": 685814003,
+    "label": "RICHIE HOOD (Hoodie, White)",
+    "hit": false,
+    "sources": [
+     "Two-tower",
+     "Popular in age band"
+    ],
+    "why": "Popular with customers aged 20-24 last week. Strongest model signals: selling fast this week, your shopping recency."
+   },
+   {
+    "rank": 4,
+    "article_id": 685814001,
+    "label": "RICHIE HOOD (Hoodie, Black)",
+    "hit": false,
+    "sources": [
+     "Two-tower"
+    ],
+    "why": "Close to your taste profile (embedding retrieval). Strongest model signals: selling fast this week, your shopping recency."
+   },
+   {
+    "rank": 5,
+    "article_id": 918522001,
+    "label": "Jackie cable vest (Sweater, Off White)",
+    "hit": false,
+    "sources": [
+     "Popular (last week)",
+     "Popular in age band"
+    ],
+    "why": "#3 best-seller last week. Strongest model signals: selling fast this week, your shopping recency."
+   },
+   {
+    "rank": 6,
+    "article_id": 715624001,
+    "label": "Becka hoodie (Hoodie, Black)",
+    "hit": false,
+    "sources": [
+     "Two-tower"
+    ],
+    "why": "Close to your taste profile (embedding retrieval). Strongest model signals: selling fast this week, your shopping recency."
+   },
+   {
+    "rank": 7,
+    "article_id": 706016001,
+    "label": "Jade HW Skinny Denim TRS (Trousers, Black)",
+    "hit": false,
+    "sources": [
+     "Two-tower",
+     "Popular in age band"
+    ],
+    "why": "Popular with customers aged 20-24 last week. Strongest model signals: selling fast this week, your shopping recency."
+   },
+   {
+    "rank": 8,
+    "article_id": 850917001,
+    "label": "Sadie Shirt (Shirt, White)",
+    "hit": false,
+    "sources": [
+     "Two-tower"
+    ],
+    "why": "Close to your taste profile (embedding retrieval). Strongest model signals: selling fast this week, your shopping recency."
+   },
+   {
+    "rank": 9,
+    "article_id": 673677002,
+    "label": "Henry polo. (1) (Sweater, Black)",
+    "hit": false,
+    "sources": [
+     "Popular (last week)"
+    ],
+    "why": "#11 best-seller last week. Strongest model signals: selling fast this week, your shopping recency."
+   },
+   {
+    "rank": 10,
+    "article_id": 706016002,
+    "label": "Jade HW Skinny Denim TRS (Trousers, Light Blue)",
+    "hit": false,
+    "sources": [
+     "Two-tower"
+    ],
+    "why": "Close to your taste profile (embedding retrieval). Strongest model signals: selling fast this week, your shopping recency."
+   },
+   {
+    "rank": 11,
+    "article_id": 372860002,
+    "label": "7p Basic Shaftless (Socks, White)",
+    "hit": false,
+    "sources": [
+     "Two-tower"
+    ],
+    "why": "Close to your taste profile (embedding retrieval). Strongest model signals: selling fast this week, your shopping recency."
+   },
+   {
+    "rank": 12,
+    "article_id": 448509014,
+    "label": "Perrie Slim Mom Denim TRS (Trousers, Blue)",
+    "hit": false,
+    "sources": [
+     "Two-tower",
+     "Popular (last week)",
+     "Popular in age band"
+    ],
+    "why": "#5 best-seller last week. Strongest model signals: selling fast this week, your shopping recency."
+   }
+  ]
+ }
+]

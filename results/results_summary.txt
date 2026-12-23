@@ -1,0 +1,25 @@
+========================== RESULTS SUMMARY (copy from here) ==========================
+run: FAST_MODE=False | kaggle=True | ALS engine=implicit | implicit=0.7.3 | torch=2.11.0+cpu | lightgbm=4.6.0 | cpus=4
+data: 31,788,324 of 31,788,324 tx | 1,371,980 customers | 105,542 articles | 2018-09-20 -> 2020-09-22
+split: ranker weeks 2020-08-26, 2020-09-02, 2020-09-09 | validation 2020-09-16 -> 2020-09-22 | 68,984 buyers, 213,728 purchases (3.10/buyer)
+val week facts: 3.9% purchases are new items | 3.9% are repurchases | 8.1% of buyers are cold-start
+
+model                    MAP@12   Recall     NDCG   HR@12  cover%  novelty  head1%    ILD
+Popular (all-time)      0.00290   0.0077   0.0053  0.0211    0.01     8.33    75.0  0.879
+Popular (last week)     0.00875   0.0255   0.0158  0.0643    0.01     7.81    83.3  0.803
+Buy-again               0.02434   0.0492   0.0348  0.0925   29.34    10.48    41.2  0.848
+Item-to-item CF         0.01264   0.0336   0.0211  0.0690   18.55    10.90    26.1  0.664
+ALS                     0.01817   0.0446   0.0288  0.0892    2.92     8.97    50.5  0.674
+BPR                     0.01140   0.0265   0.0174  0.0531   18.10    11.29    27.6  0.729
+Two-tower               0.01396   0.0395   0.0246  0.0891    5.47     8.53    66.3  0.743
+Two-stage ranker        0.03823   0.0810   0.0568  0.1590   12.00     8.58    66.9  0.738
+ranker vs best single (Buy-again): +0.01389 MAP@12 (95% CI +0.01323 .. +0.01456; +57.1%)
+
+candidate recall: Buy-again 3.0% (10) | Item-to-item CF 3.1% (16) | ALS 3.6% (14) | BPR 1.8% (14) | Two-tower 4.7% (20) | Popular (last week) 2.3% (12) | Popular in age band 2.4% (12) | All sources (union) 11.7% (77)
+train-week candidate recall: 2020-08-26 9.9% | 2020-09-02 10.6% | 2020-09-09 10.6%
+segments MAP@12: cold (0) n=5,572: ranker 0.0080 / pop-week 0.0079 / buy-again 0.0079 || light (1-5) n=5,210: ranker 0.0455 / pop-week 0.0085 / buy-again 0.0336 || regular (6-25) n=17,124: ranker 0.0400 / pop-week 0.0085 / buy-again 0.0252 || heavy (26+) n=41,078: ranker 0.0407 / pop-week 0.0090 / buy-again 0.0250
+error breakdown (% of val purchases, all customers): hit 6.3 | ranking miss 5.4 | retrieval miss 84.4 | new item 3.9
+top features (gain %): ui_days_since 15.8, i_cnt_1w 9.9, i_trend 6.8, u_days_since_last 5.6, rep_score 4.4, i_days_since_first 4.3, tt_score 4.2, ui_pcode_other 3.7, u_cnt_4w 2.9, n_sources 2.7, i2i_rank 2.4, bpr_score 2.2
+ranker: best iteration 198, 55 features
+timings: ranker data: one training week 22.8m, retrieval: two-tower 19.9m, validation: retrieval + features 6.8m, retrieval: BPR 5.3m, retrieval: ALS 3.1m, train LightGBM ranker 2.2m, load data 36s, validation: ranker inference 30s, retrieval: item-to-item 28s, retrieval: merge candidates 23s
+total runtime 34.5 min | peak RAM 7.7 GB | soft failures: none

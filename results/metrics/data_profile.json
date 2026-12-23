@@ -1,0 +1,22 @@
+{
+  "transactions_in_file": 31788324,
+  "transactions_used": 31788324,
+  "customers_in_file": 1371980,
+  "customers_used": 1371980,
+  "articles": 105542,
+  "date_start": "2018-09-20",
+  "date_end": "2020-09-22",
+  "train_cutoffs": [
+    "2020-08-26",
+    "2020-09-02",
+    "2020-09-09"
+  ],
+  "val_start": "2020-09-16",
+  "val_buyers": 68984,
+  "val_purchase_pairs": 213728,
+  "val_items_per_buyer": 3.098225675518961,
+  "val_pct_new_items": 3.8993487048959428,
+  "val_pct_repurchase_pairs": 3.9475407995208864,
+  "val_pct_cold_buyers": 8.077235300939348,
+  "customers_never_buying": 9699
+}
